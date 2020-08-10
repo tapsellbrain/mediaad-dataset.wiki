@@ -1,6 +1,6 @@
 ###### tags: `Task` `Dataset` `Mediaad`
 # Mediaad Dataset Description
-This data is for the task of click prediction in [Mediaad](mediaad.org) digital advertising platform. Mediaad shows native ads on website pages. Each webpage has some places that serve the advertisements which is called **widgets**. Each widget can show single or multiple ads.
+This data is for the task of click prediction in [Mediaad](https://www.mediaad.org) digital advertising platform. Mediaad shows native ads on website pages. Each webpage has some places that serve the advertisements which is called **widgets**. Each widget can show single or multiple ads.
 The figure below shows a sample page with some widgets. The goal of this task is to predict whether a user will click on a specific ad or not.
 <p align="center">
 <img src="https://i.imgur.com/aUNYHDM.jpg" width="500">
