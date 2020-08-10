@@ -10,7 +10,7 @@ You are provided with some metadata and the information about the context in whi
 ## Data Download
 The files can be downloded from [here](https://drive.google.com/file/d/1tVYbSaG0JdxTLLPSAESnBNvj_RIxKg5B/view?usp=sharing).
 ## File Descriptions
-
+A summary of dataset files is provided in below table. 
 | Filename | Description |
 | --- | --- |
 | `document.csv` | Metadata of each page  |
@@ -23,7 +23,7 @@ The files can be downloded from [here](https://drive.google.com/file/d/1tVYbSaG0
 |`click_train.csv`|Click events of ad displays|
 |`click_test.csv`|Test data for prediction task|
 
-
+The detailed description of files are provided in the remaining of this section.
 ### **document.csv**
 Here, by document we mean a page of a website. Each row of this file is about a page metadata. The information is about the website and the publisher that the page(document) belongs to.
 <!--     - *docId*
