@@ -79,7 +79,7 @@ creativeId,campaignId,advertiserId
 ```
 ---
 ### **creative_title.csv**
-The bag of word representation of creative titles. Each row describes a pair of a creative and q word the present in its title. ==For anonymization we present the id of words not the true values==.
+The bag of word representation of creative titles. Each row describes a pair of a creative and q word the present in its title. `For anonymization we present the id of words not the true values`.
 
 ```json=
 creativeId,wordId
