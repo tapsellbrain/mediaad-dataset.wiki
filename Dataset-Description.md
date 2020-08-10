@@ -10,6 +10,20 @@ You are provided with some metadata and the information about the context in whi
 ## Data Download
 The files can be downloded from [here](https://drive.google.com/file/d/1tVYbSaG0JdxTLLPSAESnBNvj_RIxKg5B/view?usp=sharing).
 ## File Descriptions
+
+| Filename | Description |
+| --- | --- |
+| `document.csv` | Metadata of each page  |
+| `document_topic.csv` | Topic distribution of each page |
+|`creative.csv`|Metadata of creatives (Ads)|
+|`creative_title.csv`|Bag of word representation of creative titles|
+|`creative_image.csv`|Extracted features of creative images|
+|`user_page_view.csv`|The page view history of users|
+|`event.csv`|Contextual information of ad displays|
+|`click_train.csv`|Click events of ad displays|
+|`click_test.csv`|Test data for prediction task|
+
+
 ### **document.csv**
 Here, by document we mean a page of a website. Each row of this file is about a page metadata. The information is about the website and the publisher that the page(document) belongs to.
 <!--     - *docId*
@@ -128,7 +142,7 @@ displayId,timestamp,docId,widgetId,userId,device,OS,browser
 ```
 ---
 
-### click_train.csv
+### **click_train.csv**
 This file shows for each displayId the user clicked on which ad. For each displayId there is multiple entries, but one of them is clicked. You can gather the display context information by joining this  data with **event.csv** data. This data is the main data for learning the classifier to predict the click events.
 
 ```json=
@@ -145,7 +159,7 @@ displayId,creativeId,clicked
 ```
 ---
 
-### click_test.csv
+### **click_test.csv**
 This file is the same ad **click_train.csv** but the clicked column is removed. This data is for evaluating your predictor and your predictor should guess the click label for this data. We evaluate your performance by this data.
 
 ```json=
