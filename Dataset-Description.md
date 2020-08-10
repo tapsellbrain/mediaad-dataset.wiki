@@ -5,7 +5,8 @@ The figure below shows a sample page with some widgets. The goal of this task is
 <p align="center">
 <img src="https://i.imgur.com/aUNYHDM.jpg" width="500">
 </p>
-You are provided with some metadata and the information about the context in which the ad is shown. In the next sections we first describe how to download the data, next we describe detailed information of files within dataset.
+You are provided with some metadata and the information about the context in which the ad is shown. It is worth to note that for anonymization we use ids for labeling users, pages, websites, publishers and creatives.
+In the next sections we first describe how to download the data, next we describe detailed information of files within dataset.
 
 ## Data Download
 The files can be downloded from [here](https://drive.google.com/file/d/1tVYbSaG0JdxTLLPSAESnBNvj_RIxKg5B/view?usp=sharing).
