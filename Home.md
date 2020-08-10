@@ -113,9 +113,12 @@ userId,docId,timestamp
 This file contains the information about the **Context** in which the ad is shown to the user. The *displayId* is an Id that unifies the display and can link this contextual information to the click data. In each display multiple ads are shown to the user and one or none of them is clicked. *widgetId* is the id of the widget that the ads is shown to user in it. Each page may contain multiple widgets and in each widget multiple ads are shown to the user.
 A sample page with multiple widgets:
 
+<p align="center">
 <img src="https://i.imgur.com/aUNYHDM.jpg" width="500">
+</p>
 
 Each row describes the context of a display in which some ads are shown to a user:
+
 :::info
 ```json=
 displayId,timestamp,docId,widgetId,userId,device,OS,browser
