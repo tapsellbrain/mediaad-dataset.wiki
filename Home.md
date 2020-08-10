@@ -1,7 +1,11 @@
 ###### tags: `Task` `Dataset` `Mediaad`
 # Mediaad Dataset Description
-
-
+This data is for the task of click prediction in [Mediaad](mediaad.org) digital advertising platform. Mediaad shows native ads on website pages. Each webpage has some places that serve the advertisements which is called **widgets**. Each widget can show single or multiple ads.
+The figure below shows a sample page with some widgets. The goal of this task is to predict whether a user will click on a specific ad or not.
+<p align="center">
+<img src="https://i.imgur.com/aUNYHDM.jpg" width="500">
+</p>
+You are provided with some metadata and the information about the context in which the ad is shown. In the next sections we first describe how to download the data, next we describe detailed information of files within dataset.
 
 ## Data Download
 The files can be downloded from [here](https://drive.google.com/file/d/1tVYbSaG0JdxTLLPSAESnBNvj_RIxKg5B/view?usp=sharing).
@@ -107,11 +111,6 @@ userId,docId,timestamp
 
 ### **event.csv**
 This file contains the information about the **Context** in which the ad is shown to the user. The *displayId* is an Id that unifies the display and can link this contextual information to the click data. In each display multiple ads are shown to the user and one or none of them is clicked. *widgetId* is the id of the widget that the ads is shown to user in it. Each page may contain multiple widgets and in each widget multiple ads are shown to the user.
-A sample page with multiple widgets:
-
-<p align="center">
-<img src="https://i.imgur.com/aUNYHDM.jpg" width="500">
-</p>
 
 Each row describes the context of a display in which some ads are shown to a user:
 
