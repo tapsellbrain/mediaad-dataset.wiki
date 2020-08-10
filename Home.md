@@ -1,9 +1,6 @@
 ###### tags: `Task` `Dataset` `Mediaad`
 # Mediaad Dataset Description
 
-[toc]
-
----
 
 
 ## Data Download
@@ -14,7 +11,7 @@ Here, by document we mean a page of a website. Each row of this file is about a 
 <!--     - *docId*
     - *source(website)*
     - *publisher* -->
-:::info
+
 ```json=
 docId,source,publisher
 1,0,0
@@ -27,13 +24,13 @@ docId,source,publisher
 9,6,5
 10,7,6
 ```
-:::
+---
 ### **document_topic.csv**
 This file describes the topic distributions of pages. Each row shows a pair of a page and a topic and a confidence level. We gathered this data by preprocessing the page contents.  The fields and samples are as follows:
 <!--     - docId
     - topicId
     - Confidence -->
-:::info
+
 ```json=
 docId,topicId,confidence
 10743259,37,0.49709868
@@ -46,7 +43,8 @@ docId,topicId,confidence
 10743257,33,0.24552396
 10743257,28,0.60861677
 ```
-:::
+
+---
 ### **creative.csv**
 This file contains the metadata about the ads we show users. Each row describes a different ad(creative), its campaign and its advertiser.
 :::info
